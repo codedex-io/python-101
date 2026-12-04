@@ -1,4 +1,4 @@
-# 99 Bottles 🍺
+# 99 Bottles 🍻
 # Codédex
 
 for i in range(99, 0, -1):
