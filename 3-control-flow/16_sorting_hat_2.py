@@ -72,12 +72,12 @@ elif answer == 4:
 else:
   print('Wrong input.')
   
-print("Gryffindor: ", gryffindor)
-print("Ravenclaw: ", ravenclaw)
-print("Hufflepuff: ", hufflepuff)
-print("Slytherin: ", slytherin)
+print(gryffindor)
+print(ravenclaw)
+print(hufflepuff)
+print(slytherin)
 
-# Bonus Part
+# Bonus
 
 most_points = max(gryffindor, ravenclaw, hufflepuff, slytherin)   # We'll learn about the max() function in Chapter 6
 
