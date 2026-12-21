@@ -5,7 +5,10 @@ import datetime, bday_messages
 
 today = datetime.date.today()
 
-my_next_birthday = datetime.date(2023, 4, 5)
+my_next_birthday = datetime.date(today.year, 4, 5)
+
+if my_next_birthday < today:
+  my_next_birthday = datetime.date(today.year + 1, 4, 5)
 
 days_away = my_next_birthday - today
 

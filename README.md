@@ -77,7 +77,7 @@ Walkthrough video: https://youtube.com/watch?v=ioumu_SC7F8
 - [`slot_machine.py`](https://github.com/codedex-io/python-101/blob/main/8-modules/39_slot_machine_1.py) (solution 1)
 - [`slot_machine.py`](https://github.com/codedex-io/python-101/blob/main/8-modules/39_slot_machine_2.py) (solution 2)
 - [`solar_system.py`](https://github.com/codedex-io/python-101/blob/main/8-modules/40_solar_system.py)
-- [`bday_messages.py`](https://github.com/codedex-io/python-101/blob/main/8-modules/41_bday_messages.py) (for exercise 41)
+- [`bday_messages.py`](https://github.com/codedex-io/python-101/blob/main/8-modules/bday_messages.py) (for exercise 41)
 - [`main.py`](https://github.com/codedex-io/python-101/blob/main/8-modules/41_main.py) (for exercise 41)
 - [`forty_two.py`](https://github.com/codedex-io/python-101/blob/main/8-modules/42_forty_two.py)
 - [`zen.py`](https://github.com/codedex-io/python-101/blob/main/8-modules/43_zen.py)
